@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SpaceX - Space Today</title>
+</head>
+<body style="font-family: Arial; max-width: 800px; margin: 0 auto; padding: 20px;">
+    
+    <h1>🚀 SpaceX Latest Launch</h1>
+    <h2>{{ data.name }}</h2>
+    
+    <p><strong>Tanggal:</strong> {{ data.date_utc }}</p>
+    <p><strong>Rocket:</strong> {{ data.rocket }}</p>
+    <p><strong>Detail:</strong> {{ data.details }}</p>
+    
+    <p><em>Sumber: SpaceX API</em></p>
+    
+    <hr style="margin: 30px 0;">
+    
+    <a href="/" style="
+        display: inline-block;
+        background: #007bff;
+        color: white;
+        padding: 12px 24px;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+    ">← Kembali ke Space Today</a>
+
+</body>
+</html>

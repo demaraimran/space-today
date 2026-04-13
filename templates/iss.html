@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ISS Tracker - Space Today</title>
+</head>
+<body style="font-family: Arial; max-width: 800px; margin: 0 auto; padding: 20px;">
+    
+    <h1>🛰️ ISS Tracker</h1>
+    <h2>Posisi Real-Time Stasiun Luar Angkasa</h2>
+    
+    <p><strong>Latitude:</strong> {{ data.latitude }}</p>
+    <p><strong>Longitude:</strong> {{ data.longitude }}</p>
+    <p><strong>Altitude:</strong> {{ data.altitude }} km</p>
+    <p><strong>Velocity:</strong> {{ data.velocity }} km/h</p>
+    
+    <p><em>Update real-time dari Where The ISS At API</em></p>
+    
+    <hr style="margin: 30px 0;">
+    
+    <a href="/" style="
+        display: inline-block;
+        background: #007bff;
+        color: white;
+        padding: 12px 24px;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+    ">← Kembali ke Space Today</a>
+
+</body>
+</html>
